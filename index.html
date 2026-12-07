@@ -1,0 +1,517 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MAZE RUSH | Laberinto contra reloj</title>
+
+    <!-- Hoja de estilos -->
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <!-- Tipografías -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Montserrat:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ==================== ENCABEZADO ==================== -->
+    <header class="encabezado">
+
+        <a class="marca" data-pantalla="pantalla-inicio" href="#pantalla-inicio">
+            <span>⚙</span> MAZE RUSH
+        </a>
+
+        <nav class="menu" aria-label="Navegación principal">
+            <a data-pantalla="pantalla-inicio" href="#pantalla-inicio">Inicio</a>
+            <a data-pantalla="pantalla-como-jugar" href="#pantalla-como-jugar">Cómo jugar</a>
+            <a data-pantalla="pantalla-niveles" href="#pantalla-niveles">Niveles</a>
+            <a data-pantalla="pantalla-jugar" href="#pantalla-jugar">Jugar</a>
+            <a data-pantalla="pantalla-resultados" href="#pantalla-resultados">Resultados</a>
+            <a data-pantalla="pantalla-ranking" href="#pantalla-ranking">Ranking</a>
+        </nav>
+
+        <button class="boton-tema" id="btnTema" type="button">
+            ☀ Modo claro
+        </button>
+
+    </header>
+
+
+    <!-- ==================== CONTENIDO PRINCIPAL ==================== -->
+    <main>
+
+        <!-- ==================== INICIO ==================== -->
+        <div class="pantalla" id="pantalla-inicio">
+
+            <section class="inicio">
+
+                <div class="inicio-contenido">
+
+                    <span class="etiqueta">
+                        ⚙ DESAFÍA EL TIEMPO ⚙
+                    </span>
+
+                    <h1>
+                        BIENVENIDO A
+                        <span>MAZE RUSH</span>
+                    </h1>
+
+                    <p class="descripcion-inicio">
+                        Entra al laberinto, supera los obstáculos
+                        y encuentra la salida antes de que termine
+                        el tiempo.
+                    </p>
+
+                    <a
+                        class="boton-principal"
+                        data-pantalla="pantalla-jugar"
+                        href="#pantalla-jugar">
+                        COMENZAR A JUGAR
+                    </a>
+
+                </div>
+
+                <div class="inicio-logo">
+                    <img
+                        src="img/logo-maze-rush.jpeg"
+                        alt="Logo oficial de MAZE RUSH">
+                </div>
+
+            </section>
+
+
+            <!-- Presentación del videojuego -->
+            <section class="presentacion">
+
+                <div class="titulo-seccion">
+                    <span>LA AVENTURA COMIENZA</span>
+                    <h2>¿ESTÁS LISTO PARA EL RETO?</h2>
+                </div>
+
+                <p>
+                    MAZE RUSH es un videojuego de laberintos contra reloj.
+                    Tu objetivo es recorrer cada escenario, evitar los
+                    obstáculos y llegar a la meta en el menor tiempo posible.
+                </p>
+
+                <div class="tarjetas-info">
+
+                    <article class="tarjeta">
+                        <span class="icono">⏱</span>
+                        <h3>Contra reloj</h3>
+                        <p>
+                            Completa cada recorrido antes de que se agote
+                            el tiempo.
+                        </p>
+                    </article>
+
+                    <article class="tarjeta">
+                        <span class="icono">⚙</span>
+                        <h3>Obstáculos</h3>
+                        <p>
+                            Supera los desafíos que encontrarás en el
+                            laberinto.
+                        </p>
+                    </article>
+
+                    <article class="tarjeta">
+                        <span class="icono">🏆</span>
+                        <h3>Consigue puntos</h3>
+                        <p>
+                            Completa los niveles y registra tus resultados.
+                        </p>
+                    </article>
+
+                </div>
+
+            </section>
+
+        </div>
+
+
+        <!-- ==================== CÓMO JUGAR ==================== -->
+        <div class="pantalla" id="pantalla-como-jugar">
+
+            <section class="seccion">
+
+                <div class="titulo-seccion">
+                    <span>INSTRUCCIONES</span>
+                    <h2>¿CÓMO JUGAR?</h2>
+                </div>
+
+                <div class="instrucciones">
+
+                    <article class="instruccion">
+                        <span>01</span>
+                        <div>
+                            <h3>Registra tu nombre</h3>
+                            <p>
+                                Escribe tu nombre para identificar tus
+                                resultados.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="instruccion">
+                        <span>02</span>
+                        <div>
+                            <h3>Elige tu nivel</h3>
+                            <p>
+                                Prepárate para superar los cinco niveles.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="instruccion">
+                        <span>03</span>
+                        <div>
+                            <h3>Encuentra la salida</h3>
+                            <p>
+                                Muévete por el laberinto y evita los
+                                obstáculos.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="instruccion">
+                        <span>04</span>
+                        <div>
+                            <h3>Supera el tiempo</h3>
+                            <p>
+                                Completa el recorrido y consigue puntos.
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+
+            </section>
+
+        </div>
+
+
+        <!-- ==================== NIVELES ==================== -->
+        <div class="pantalla" id="pantalla-niveles">
+
+            <section class="seccion">
+
+                <div class="titulo-seccion">
+                    <span>CINCO DESAFÍOS</span>
+                    <h2>LOS NIVELES</h2>
+                </div>
+
+                <div class="tarjetas-niveles">
+
+                    <article class="nivel">
+                        <span class="numero-nivel">01</span>
+                        <h3>Nivel 1</h3>
+                        <p>El comienzo del laberinto.</p>
+                        <span class="dificultad">FÁCIL</span>
+                    </article>
+
+                    <article class="nivel">
+                        <span class="numero-nivel">02</span>
+                        <h3>Nivel 2</h3>
+                        <p>Un recorrido con nuevos retos.</p>
+                        <span class="dificultad">FÁCIL</span>
+                    </article>
+
+                    <article class="nivel">
+                        <span class="numero-nivel">03</span>
+                        <h3>Nivel 3</h3>
+                        <p>El desafío comienza a aumentar.</p>
+                        <span class="dificultad">MEDIO</span>
+                    </article>
+
+                    <article class="nivel">
+                        <span class="numero-nivel">04</span>
+                        <h3>Nivel 4</h3>
+                        <p>Más obstáculos y menos tiempo.</p>
+                        <span class="dificultad">DIFÍCIL</span>
+                    </article>
+
+                    <article class="nivel">
+                        <span class="numero-nivel">05</span>
+                        <h3>Nivel 5</h3>
+                        <p>El desafío final.</p>
+                        <span class="dificultad">EXPERTO</span>
+                    </article>
+
+                </div>
+
+            </section>
+
+        </div>
+
+
+        <!-- ==================== JUGAR Y REGISTRO ==================== -->
+        <div class="pantalla activa" id="pantalla-jugar">
+
+            <section class="seccion">
+
+                <div class="titulo-seccion">
+                    <span>PREPARA TU PARTIDA</span>
+                    <h2>ACCESO DE JUGADORES</h2>
+                </div>
+
+                <div class="panel-registro">
+
+                    <p>Inicia sesión o crea una cuenta para jugar y guardar tus partidas.</p>
+
+                    <div class="selector-acceso" id="selectorAcceso" role="group" aria-label="Tipo de acceso">
+                        <button id="btnModoSesion" type="button" aria-pressed="true">
+                            INICIAR SESIÓN
+                        </button>
+                        <button id="btnModoRegistro" type="button" aria-pressed="false">
+                            CREAR CUENTA
+                        </button>
+                    </div>
+
+                    <form id="formSesion">
+                        <label for="usuarioSesion">Usuario</label>
+                        <input
+                            type="text"
+                            id="usuarioSesion"
+                            minlength="3"
+                            maxlength="30"
+                            placeholder="Tu usuario"
+                            autocomplete="username"
+                            required>
+
+                        <label for="contrasenaSesion">Contraseña</label>
+                        <input
+                            type="password"
+                            id="contrasenaSesion"
+                            maxlength="128"
+                            placeholder="Tu contraseña"
+                            autocomplete="current-password"
+                            required>
+
+                        <button class="boton-principal" type="submit">
+                            ENTRAR
+                        </button>
+                    </form>
+
+                    <form id="formRegistro" hidden>
+                        <label for="usuarioRegistro">Usuario</label>
+                        <input
+                            type="text"
+                            id="usuarioRegistro"
+                            minlength="3"
+                            maxlength="30"
+                            placeholder="3 a 30 caracteres: letras, números, punto, @, guion o guion bajo"
+                            autocomplete="username"
+                            required>
+
+                        <label for="nombreJugador">Nombre visible en el juego</label>
+                        <input
+                            type="text"
+                            id="nombreJugador"
+                            maxlength="50"
+                            placeholder="Escribe tu nombre..."
+                            autocomplete="name"
+                            required>
+
+                        <label for="contrasenaRegistro">Contraseña (mínimo 8 caracteres)</label>
+                        <input
+                            type="password"
+                            id="contrasenaRegistro"
+                            minlength="8"
+                            maxlength="128"
+                            placeholder="Crea una contraseña"
+                            autocomplete="new-password"
+                            required>
+
+                        <button class="boton-principal" type="submit">
+                            CREAR CUENTA
+                        </button>
+                    </form>
+
+                    <div id="panelSesionActiva" hidden>
+                        <p id="mensajeSesion"></p>
+                        <button class="boton-principal" id="btnCerrarSesion" type="button">
+                            CERRAR SESIÓN
+                        </button>
+                    </div>
+
+                    <p id="mensajeAcceso" aria-live="polite"></p>
+
+                </div>
+
+                <!-- El juego se muestra después de iniciar sesión y abrir la pantalla Jugar. -->
+                <div id="zonaJuego" class="zona-juego" hidden>
+
+                    <div class="titulo-seccion titulo-juego">
+                        <span>ENTRA AL DESAFÍO</span>
+                        <h2>JUEGA MAZE RUSH</h2>
+                    </div>
+
+                    <div class="panel-juego">
+
+                        <div class="panel-juego-cabecera">
+                            <span>⚙ SISTEMA DE JUEGO</span>
+                            <span class="estado-juego">● JUEGO DISPONIBLE</span>
+                        </div>
+
+                        <div class="contenedor-juego">
+                            <iframe
+                                id="iframeJuego"
+                                data-src="Juego/maze-rush.html"
+                                title="Videojuego Maze Rush"
+                                loading="lazy"
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+
+        <!-- ==================== RESULTADOS ==================== -->
+        <div class="pantalla" id="pantalla-resultados">
+
+            <section class="seccion">
+
+                <div class="titulo-seccion">
+                    <span>ESTADÍSTICAS</span>
+                    <h2>TUS RESULTADOS</h2>
+                </div>
+
+                <div class="resultados">
+
+                    <article class="resultado">
+                        <span>🏆</span>
+                        <h3>Puntos</h3>
+                        <p id="resultadoPuntos">--</p>
+                    </article>
+
+                    <article class="resultado">
+                        <span>⚙</span>
+                        <h3>Nivel</h3>
+                        <p id="resultadoNivel">--</p>
+                    </article>
+
+                    <article class="resultado">
+                        <span>⏱</span>
+                        <h3>Tiempo</h3>
+                        <p id="resultadoTiempo">--</p>
+                    </article>
+
+                    <article class="resultado">
+                        <span>🎮</span>
+                        <h3>Estado</h3>
+                        <p id="resultadoEstado">--</p>
+                    </article>
+
+                </div>
+
+            </section>
+
+        </div>
+
+
+        <!-- ==================== RANKING E HISTORIAL ==================== -->
+        <div class="pantalla" id="pantalla-ranking">
+
+            <section class="seccion">
+
+                <div class="titulo-seccion">
+                    <span>LOS MEJORES JUGADORES</span>
+                    <h2>RANKING</h2>
+                </div>
+
+                <div class="tabla-contenedor">
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Posición</th>
+                                <th>Jugador</th>
+                                <th>Puntos</th>
+                                <th>Nivel</th>
+                                <th>Tiempo</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="tablaRanking">
+                            <tr>
+                                <td colspan="5">
+                                    Todavía no hay resultados guardados.
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                </div>
+
+            </section>
+
+
+            <!-- Historial -->
+            <section class="seccion">
+
+                <div class="titulo-seccion">
+                    <span>REGISTRO DE PARTIDAS</span>
+                    <h2>HISTORIAL</h2>
+                </div>
+
+                <div class="tabla-contenedor">
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Jugador</th>
+                                <th>Juego</th>
+                                <th>Puntos</th>
+                                <th>Resultado</th>
+                                <th>Fecha</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="tablaHistorial">
+                            <tr>
+                                <td colspan="5">
+                                    Todavía no hay partidas guardadas.
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- ==================== PIE DE PÁGINA ==================== -->
+    <footer class="footer">
+
+        <p>MAZE RUSH © 2026</p>
+        <p>Proyecto escolar de desarrollo de videojuegos.</p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="js/config.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
